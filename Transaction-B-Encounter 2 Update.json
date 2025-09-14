@@ -1,0 +1,36 @@
+{
+    "resourceType": "Bundle",
+    "id": "839b0130-e84c-4eeb-a137-1bc3cb246c6a",
+    "meta": {
+        "lastUpdated": "2025-09-14T08:30:15.435+00:00"
+    },
+    "type": "searchset",
+    "total": 1,
+    "link": [
+        {
+            "relation": "self",
+            "url": "https://hapi.fhir.org/baseR5/Encounter?patient=Patient%2F809934"
+        }
+    ],
+    "entry": [
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Encounter/809935",
+            "resource": {
+                "resourceType": "Encounter",
+                "id": "809935",
+                "meta": {
+                    "versionId": "2",
+                    "lastUpdated": "2025-09-14T08:21:35.768+00:00",
+                    "source": "#hkUtVyctBp6BqR0g"
+                },
+                "status": "in-progress",
+                "subject": {
+                    "reference": "Patient/809934"
+                }
+            },
+            "search": {
+                "mode": "match"
+            }
+        }
+    ]
+}

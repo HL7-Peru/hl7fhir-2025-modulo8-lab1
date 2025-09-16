@@ -1,0 +1,20 @@
+Pregunta para reflexionar:
+👉 ¿Qué campos del recurso Patient puedes usar como criterios de búsqueda (ej. birthdate, gender)?
+
+name: permite buscar por nombres del paciente (ejemplo: GET /Patient?name=Ana).
+
+family: específicamente por apellido (ejemplo: GET /Patient?family=Perez).
+
+given: por nombre de pila (ejemplo: GET /Patient?given=Ana).
+
+identifier: por un identificador único (ej. DNI, historia clínica).
+
+birthdate: fecha de nacimiento (ejemplo: GET /Patient?birthdate=1991-03-14).
+
+gender: sexo del paciente (male, female, other, unknown).
+
+address: (incluye partes como ciudad, código postal, país).
+
+telecom: buscar por teléfono, correo electrónico u otro contacto.
+
+active: si el paciente está activo (true o false).

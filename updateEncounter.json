@@ -1,0 +1,13 @@
+{
+    "resourceType": "Encounter",
+    "id": "794338",
+    "meta": {
+        "versionId": "3",
+        "lastUpdated": "2025-09-22T22:36:12.647+00:00",
+        "source": "#aVPfvbspF2d07yck"
+    },
+    "status": "in-progress",
+    "subject": {
+        "reference": "Patient/794334"
+    }
+}

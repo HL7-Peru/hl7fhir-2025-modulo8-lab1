@@ -1,0 +1,15 @@
+{
+    "resourceType": "Bundle",
+    "id": "e68a83c7-ec07-4115-94f2-9c5aab298e65",
+    "meta": {
+        "lastUpdated": "2025-09-22T21:18:05.502+00:00"
+    },
+    "type": "searchset",
+    "total": 0,
+    "link": [
+        {
+            "relation": "self",
+            "url": "https://hapi.fhir.org/baseR5/Observation?code=http%3A%2F%2Floinc.org%7C85354-9&subject=Patient%2F794334"
+        }
+    ]
+}
